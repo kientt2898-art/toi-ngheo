@@ -8,7 +8,9 @@ Mình làm app này vì ghi chi tiêu xong chỉ biết tiền đã đi đâu, m
 
 App không có quảng cáo, không cần tạo tài khoản, sổ thu chi nằm trên điện thoại của bạn. Hiện mọi thứ đều miễn phí. Sau này có thể có vài tính năng nâng cao trả tiền một lần, còn đổi giá ra giờ làm việc, nhập tay, xem sổ và sao lưu thì vẫn miễn phí.
 
-**[Tham gia dùng thử](#tham-gia-dùng-thử)** | **[Xem video 1 phút](toi-ngheo.mp4)** | **[Chính sách quyền riêng tư](https://kientt2898-art.github.io/toi-ngheo-privacy/)**
+**[Tham gia dùng thử](#tham-gia-dùng-thử)** | **[Chính sách quyền riêng tư](https://kientt2898-art.github.io/toi-ngheo-privacy/)**
+
+https://github.com/user-attachments/assets/49b34510-6fa3-47fd-8604-c1fc667ae71d
 
 <p>
 <img src="anh/vi-1.jpg" width="32%" alt="Màn Quy đổi: balo 1.350.000đ bằng 15 giờ làm việc">
