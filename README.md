@@ -64,13 +64,15 @@ App chỉ tự vào mạng để tải tỉ giá, không gửi kèm gì trong s�
 
 ## Tham gia dùng thử
 
-Bạn cần điện thoại Android 8 trở lên. App đang thử kín trên Google Play nên phải được thêm vào danh sách mới tải được:
+Bạn cần điện thoại Android 8 trở lên. App đang thử kín trên Google Play nên phải vào nhóm người thử mới tải được. Nhớ dùng đúng Gmail đang dùng trên CH Play ở cả hai bước đầu:
 
-1. Gửi địa chỉ Gmail bạn dùng trên CH Play tới **toingheo.app@gmail.com**. Đừng ghi email vào mục Issues, ở đó ai cũng xem được.
-2. Khi mình báo đã thêm, mở **[trang thử nghiệm](https://play.google.com/apps/testing/vn.toingheo.app)** bằng đúng Gmail đó, bấm tham gia rồi tải app. Chưa được thêm mà mở thì trang sẽ báo lỗi.
+1. Vào **[nhóm người thử](https://groups.google.com/g/cong-dong-12-tester-android)**. Wifi không mở được thì thử 4G.
+2. Mở **[trang thử nghiệm](https://play.google.com/apps/testing/vn.toingheo.app)**, bấm tham gia rồi tải app. Chưa vào nhóm mà mở thì trang sẽ báo lỗi.
 3. Cứ dùng bình thường và giữ app ít nhất 14 ngày. Google yêu cầu vậy thì mình mới xin mở app cho mọi người được.
 
-Email của bạn chỉ dùng để thêm vào danh sách thử. Chỉ tải Tôi Nghèo từ Google Play, mình không gửi file cài đặt cho ai. Có người gửi file như vậy thì bạn đừng cài.
+Kẹt ở bước nào thì gửi email cho mình ở **toingheo.app@gmail.com**. Đừng ghi email vào mục Issues, ở đó ai cũng xem được.
+
+Chỉ tải Tôi Nghèo từ Google Play, mình không gửi file cài đặt cho ai. Có người gửi file như vậy thì bạn đừng cài.
 
 ## Góp ý
 
